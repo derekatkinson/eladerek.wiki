@@ -8,11 +8,10 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 2. Rear thruster for dashing (spanning longer gaps, moving up steep slopes)
 3. More fuel or something to allow you to double jump??
 
-# Art requirements
+# Player
 
-## Player
-
-### Basic robot (start of game)
+## Art requirements
+### Basic robot (start of the game)
 1. Robot idle - basic
 2. Robot move - basic
 
@@ -29,7 +28,12 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 10. Robot jump - real thruster off, down thruster on
 11. Robot fall - thrusters off
 
-## Environment
+## Programming Requirements
+### Movement
+1. Double Jumping
+2. Dashing
+
+# Environment
 
 ### Portal object
 
@@ -54,3 +58,7 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 
 1. Holding first portal part
 2. Holding second portal part
+
+# Programming Requirement
+
+#Player
