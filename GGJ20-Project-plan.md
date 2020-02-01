@@ -11,6 +11,7 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 # Player
 
 ## Art requirements
+
 ### Basic robot (start of the game)
 1. Robot idle - basic
 2. Robot move - basic
