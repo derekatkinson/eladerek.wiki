@@ -31,22 +31,22 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 11. ~Robot fall - thrusters off~
 
 ### Double jump
-Same as 7-11 with different color flame
+~Same as 7-11 with different color flame~ _We decided against doing this during the game jam._
 
 # Environment
 
 ### Portal object
 
-1. Portal - fully functional
+1. ~Portal - fully functional~
 2. Portal - breaking animation (e.g. overload)
-3. Portal - broken
-4. Portal - first fix, tiny portal restored
-5. Portal - second fix, medium portal restored
-6. Portal - third fix, portal almost fully functional
+3. ~Portal - broken~
+4. ~Portal - first fix, tiny portal restored~
+5. ~Portal - second fix, medium portal restored~
+6. ~Portal - third fix, portal almost fully functional~
 
 ### TileMap
 
-1. Basic ground, walls, slopes tileset
+1. ~Basic ground, walls, slopes tileset~
 
 ### Portal parts
 
