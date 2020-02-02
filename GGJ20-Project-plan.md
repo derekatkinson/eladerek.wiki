@@ -15,12 +15,13 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 ### Basic robot (start of the game)
 1. ~Robot idle - basic~
 2. ~Robot move - basic~
+Robot fall - basic
 
 ### Downward-pointing thruster (first upgrade)
 3. ~Robot idle - down thruster off~
 4. ~Robot move - down thruster off~
 5. ~Robot jump - down thruster on~
-6. Robot fall - down thruster off
+6. ~Robot fall - down thruster off~
 
 ### Rear-pointing thruster with previously acquired downward-pointing thruster (second upgrade)
 7. Robot idle - thrusters off
@@ -28,6 +29,9 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 9. Robot move - rear thruster on, down thruster off
 10. Robot jump - real thruster off, down thruster on
 11. Robot fall - thrusters off
+
+### Double jump
+Same as 7-11 with different color flame
 
 # Environment
 
