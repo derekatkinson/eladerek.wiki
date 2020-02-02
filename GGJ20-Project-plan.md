@@ -13,7 +13,7 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 ## Player
 
 ### Basic robot (start of the game)
-1. Robot idle - basic
+1. ~Robot idle - basic~
 2. ~Robot move - basic~
 
 ### Downward-pointing thruster (first upgrade)
