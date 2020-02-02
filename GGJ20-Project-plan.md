@@ -17,9 +17,9 @@ You are a repair robot. You arrive via a teleporter, which immediately breaks do
 2. ~Robot move - basic~
 
 ### Downward-pointing thruster (first upgrade)
-3. Robot idle - down thruster off
-4. Robot move - down thruster off
-5. Robot jump - down thruster on
+3. ~Robot idle - down thruster off~
+4. ~Robot move - down thruster off~
+5. ~Robot jump - down thruster on~
 6. Robot fall - down thruster off
 
 ### Rear-pointing thruster with previously acquired downward-pointing thruster (second upgrade)
